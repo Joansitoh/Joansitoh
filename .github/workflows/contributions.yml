@@ -1,4 +1,4 @@
-name: Contribution graph
+name: Contribution graph and streak
 
 on:
   schedule:
@@ -17,7 +17,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: node scripts/graph.mjs --check
-      - run: node scripts/graph.mjs "$GITHUB_REPOSITORY_OWNER" dist
+      - run: node scripts/streak.mjs --check
+      - run: |
+          node scripts/graph.mjs "$GITHUB_REPOSITORY_OWNER" dist
+          node scripts/streak.mjs "$GITHUB_REPOSITORY_OWNER" dist
         env:
           GITHUB_TOKEN: ${{ github.token }}
       - name: Publish to the output branch
@@ -27,5 +30,5 @@ jobs:
         run: |
           git init -q -b output
           git add .
-          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Update contribution graph"
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Update contribution graph and streak"
           git push -qf "https://x-access-token:$GITHUB_TOKEN@github.com/$GITHUB_REPOSITORY.git" output

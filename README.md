@@ -124,6 +124,15 @@ Spare parts are still available: [sLibs](https://github.com/Joansitoh/minecraft-
 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/part-mods-dark.svg"><img src="assets/part-mods-light.svg" width="32" alt=""></picture> | **Extensions and mods** | `WebExtensions` `WebAssembly` `Spigot` `BungeeCord` |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/part-automation-dark.svg"><img src="assets/part-automation-light.svg" width="32" alt=""></picture> | **Automation** | `n8n` `Claude Code` `LLM agents` `Playwright` |
 
+## Uptime
+
+The technician was told to take a day off. This is how that is going.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Joansitoh/Joansitoh/output/streak-dark.svg">
+  <img src="https://raw.githubusercontent.com/Joansitoh/Joansitoh/output/streak-light.svg" width="100%" alt="A factory sign that counts my days in a row with contributions, updated daily. Below it: best streak, best day, active days this year and all-time contributions.">
+</picture>
+
 ## Automatic diagnostics
 
 If the display starts glitching, check for bugs. Do not trust the display.
