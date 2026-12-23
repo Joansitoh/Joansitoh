@@ -1,143 +1,138 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Joansitoh/Joansitoh/main/header.png" alt="Joansiitoh" />
-</p>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/cover-dark-mobile.svg">
+  <source media="(max-width: 600px)" srcset="assets/cover-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cover-dark.svg">
+  <img src="assets/cover-light.svg" width="100%" alt="Cover of a troubleshooting guide, drawn like wordless assembly instructions. First panel, crossed out: a person alone with a broken, smoking computer. Second panel, ticked: the same person and Joan, in a cap and holding a wrench, next to a computer that works.">
+</picture>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Full+Stack+Developer;Vue+%2B+Vite+%2B+Tailwind+CSS;Desktop+%26+Mobile+Apps;Building+software+since+2014&font=Fira+Code&center=true&width=600&height=50&duration=3000&pause=900&color=7FFF00&background=00000000" alt="Typing introduction" />
-</p>
+# Is something on your computer bothering you?
 
-<p align="center">
-  <a href="https://joancabrera.es"><img src="https://img.shields.io/badge/Portfolio-joancabrera.es-101010?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://github.com/Joansitoh"><img src="https://img.shields.io/badge/GitHub-Joansitoh-101010?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="mailto:joan.programas@gmail.com"><img src="https://img.shields.io/badge/Contact-Email-101010?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://twitter.com/joansiitohtv"><img src="https://img.shields.io/badge/X-@joansiitohtv-101010?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-</p>
+I'm Joan Cabrera, also known as Joansiitoh, a full-stack and systems developer in Barcelona. I build small, sharp tools for Windows, Linux and the browser. Find your symptom below: every fix is a public repository.
 
-<p align="center">
-  <i>From Minecraft networks to full-stack products, desktop tools and mobile apps.</i>
-</p>
+**[joancabrera.es](https://joancabrera.es)** · [Email](mailto:dev@joancabrera.es) · [LinkedIn](https://www.linkedin.com/in/joancabreragarcia) · [X](https://twitter.com/joansiitohtv)
 
-<br />
+## Common symptoms
 
-<h2 align="center">Technology Stack</h2>
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Fig.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Symptom and fix |
+| :---: | :--- |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/taskbar-dark.svg"><img src="assets/taskbar-light.svg" width="150" alt="A taskbar being fitted into a monitor"></picture> | **Your taskbar is from the wrong Windows**<br><br>Install **[lumbak](https://github.com/Joansitoh/lumbak)**. It replaces the taskbar, Start menu, tray and notifications with the Windows 7, 8.1, 10 or 11 ones, or with a dock. Native Rust, no web view. |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/snip-dark.svg"><img src="assets/snip-light.svg" width="150" alt="Scissors cutting the corner off a picture"></picture> | **You need a screenshot, or the text inside one**<br><br>Install **[Kirie](https://github.com/Joansitoh/kirie)**. Screenshots, screen recording, text capture and an editor for Windows, in one 2 MB Rust exe. |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/voice-dark.svg"><img src="assets/voice-light.svg" width="150" alt="A voice note turning into lines of text"></picture> | **Someone sent you a very long voice note**<br><br>Install **[Kikigaki](https://github.com/Joansitoh/kikigaki)**. It transcribes WhatsApp Desktop voice notes on your own PC, without sending them anywhere. |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/loud-dark.svg"><img src="assets/loud-light.svg" width="150" alt="A speaker whose loudest peaks are cut off"></picture> | **A video just blew your ears out**<br><br>Add **[Decibel Limiter](https://github.com/Joansitoh/decibel-limiter)** to [Chrome](https://chromewebstore.google.com/detail/decibel-limiter/jhdflfacjalpcajleapijmclnbilnjlh) or [Firefox](https://addons.mozilla.org/firefox/addon/decibel-limiter/). It turns loud peaks down before you hear them. |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/firewall-dark.svg"><img src="assets/firewall-light.svg" width="150" alt="A server with two open ports and one blocked"></picture> | **You never remember the firewall commands**<br><br>Use **[UFW Manager GUI](https://github.com/Joansitoh/ufw_manager_gui)**. Open and close the ports of a remote Linux machine over SSH, from a window. My most starred repository. |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/ssh-dark.svg"><img src="assets/ssh-light.svg" width="150" alt="A door with the number 22 and an eye on it"></picture> | **Someone keeps knocking on port 22**<br><br>Set up **[Netvisr SSH Monitor](https://github.com/Joansitoh/ssh_monitor)**. It shows SSH and sudo activity on your machines. Its [filter](https://github.com/Joansitoh/ssh_monitor_filter) bans offenders. |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/theme-dark.svg"><img src="assets/theme-light.svg" width="150" alt="A desktop hanging from a coat hanger"></picture> | **You moved to Linux and miss how Windows 11 looks**<br><br>Dress it in **[Glasspane](https://github.com/Joansitoh/glasspane-theme)**, a dark, glassy theme for KDE Plasma 6 with its own start menu. |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/battery-dark.svg"><img src="assets/battery-light.svg" width="150" alt="A nearly empty battery"></picture> | **Your laptop dies without warning**<br><br>Run **[battery-alerts](https://github.com/Joansitoh/battery-alerts)**, a small shell script that sends battery notifications on Linux. |
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Vue-42B883?style=for-the-badge&logo=vue.js&logoColor=white" alt="Vue" />
-  <img src="https://img.shields.io/badge/Nuxt-00DC82?style=for-the-badge&logo=nuxt.js&logoColor=white" alt="Nuxt" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS_4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-</p>
+<details>
+<summary><b>Less common symptoms</b></summary>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Element_Plus-409EFF?style=for-the-badge&logo=element&logoColor=white" alt="Element Plus" />
-  <img src="https://img.shields.io/badge/PrimeVue-41B883?style=for-the-badge&logo=primevue&logoColor=white" alt="PrimeVue" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-</p>
+<br>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Rust-B7410E?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
-</p>
+- **You need a CV.** Open [CV Forge](https://cv-forge-ashen.vercel.app), fill it in and export a PDF. [Code](https://github.com/Joansitoh/cv-forge).
+- **You have too many Edge profiles.** [Edge Profile Manager](https://github.com/Joansitoh/edge-profile-manager) switches between them.
+- **You want to edit a [Horizon](https://github.com/horizon-rust/horizon) replay.** [Replay Studio](https://github.com/Joansitoh/replay-studio) is the editor, as a sandboxed WebAssembly mod.
+- **You have to click the same spot all day.** [BitClicker](https://github.com/Joansitoh/bit-clicker) does it for you on Windows.
+- **You want to see a site on several devices at once.** [Multi Browser Checker](https://github.com/Joansitoh/multi-browser-checker) puts them in one view.
+- **Your wallpaper needs a neon sign.** [Lively Neon Sign](https://github.com/Joansitoh/lively-neon-sign) is one, and you can customise it.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white" alt="Electron" />
-  <img src="https://img.shields.io/badge/Tauri-24C8DB?style=for-the-badge&logo=tauri&logoColor=111111" alt="Tauri" />
-  <img src="https://img.shields.io/badge/Capacitor-119EFF?style=for-the-badge&logo=capacitor&logoColor=white" alt="Capacitor" />
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/Bun-FBF0DF?style=for-the-badge&logo=bun&logoColor=111111" alt="Bun" />
-</p>
+</details>
 
-<br />
+## Service history
 
-<h2 align="center">What I build</h2>
+Same technician, better tools.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Products-Full--stack-101010?style=for-the-badge&labelColor=7FFF00&color=101010" alt="Products: full-stack" />
-  <img src="https://img.shields.io/badge/Automation-Integrations-101010?style=for-the-badge&labelColor=7FFF00&color=101010" alt="Automation and integrations" />
-  <img src="https://img.shields.io/badge/Apps-Desktop_%26_mobile-101010?style=for-the-badge&labelColor=7FFF00&color=101010" alt="Desktop and mobile apps" />
-  <img src="https://img.shields.io/badge/Backends-APIs_%26_data-101010?style=for-the-badge&labelColor=7FFF00&color=101010" alt="Backends, APIs and data" />
-</p>
+<table>
+<tr>
+<td width="33%" valign="top">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/year-2018-dark.svg"><img src="assets/year-2018-light.svg" width="100%" alt="A person puzzled by a smoking block"></picture>
+<br><b>2018. Hello, world</b><br>
+Java, a Minecraft server and a lot of stack traces.
+</td>
+<td width="33%" valign="top">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/year-2021-dark.svg"><img src="assets/year-2021-light.svg" width="100%" alt="A person throwing a grappling hook onto a stack of blocks"></picture>
+<br><b>2021. Plugins for real networks</b><br>
+Spigot and BungeeCord: <a href="https://github.com/Joansitoh/minecraft-lunarparty-plugin">parties</a>, <a href="https://github.com/Joansitoh/minecraft-bungeestaffs-plugin">staff tools</a> and <a href="https://github.com/Joansitoh/minecraft-grapple-plugin">grappling hooks</a>.
+</td>
+<td width="33%" valign="top">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/year-2023-dark.svg"><img src="assets/year-2023-light.svg" width="100%" alt="A person next to a server with a shield"></picture>
+<br><b>2023. Own the servers too</b><br>
+Linux, Nginx, Apache and the <a href="https://github.com/Joansitoh/ufw_manager_gui">firewall manager</a> I needed.
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/year-2024-dark.svg"><img src="assets/year-2024-light.svg" width="100%" alt="A person pointing at a dashboard"></picture>
+<br><b>2024. React, Electron, dashboards</b><br>
+<a href="https://github.com/Joansitoh/ssh_monitor">SSH Monitor</a>, <a href="https://github.com/Joansitoh/bit-clicker">BitClicker</a> and a pile of small tools.
+</td>
+<td width="33%" valign="top">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/year-2025-dark.svg"><img src="assets/year-2025-light.svg" width="100%" alt="A person and a robot greeting each other"></picture>
+<br><b>2025. Agents join the team</b><br>
+<a href="https://github.com/Joansitoh/cv-forge">CV Forge</a>, and automation pipelines with LLM agents.
+</td>
+<td width="33%" valign="top">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/year-2026-dark.svg"><img src="assets/year-2026-light.svg" width="100%" alt="The same person, now with a cap and a wrench, next to a finished desktop"></picture>
+<br><b>2026. Rust, Wasm and the desktop</b><br>
+<a href="https://github.com/Joansitoh/lumbak">lumbak</a>, <a href="https://github.com/Joansitoh/kirie">Kirie</a>, <a href="https://github.com/Joansitoh/kikigaki">Kikigaki</a>, <a href="https://github.com/Joansitoh/decibel-limiter">Decibel Limiter</a>, <a href="https://github.com/Joansitoh/glasspane-theme">Glasspane</a> and <a href="https://github.com/Joansitoh/replay-studio">Replay Studio</a>.
+</td>
+</tr>
+</table>
 
-<p align="center">
-  I work across the whole product: interface, business logic, APIs, data and deployment.
-</p>
+## Safety information
 
-<p align="center">
-  <sub>Vue / Nuxt / React / Vite / Tailwind CSS &nbsp; · &nbsp; n8n / REST / Webhooks &nbsp; · &nbsp; Electron / Tauri / Capacitor / Kotlin &nbsp; · &nbsp; Rust / Python / Node.js / Java / SQL / NoSQL</sub>
-</p>
+> [!WARNING]
+> Kikigaki is not affiliated with WhatsApp. It depends on how WhatsApp works inside, so an update may break it. If that happens, it tells you below the note.
 
-<br />
+> [!NOTE]
+> The lumbak and Kikigaki installers are not signed, so Windows may show a warning when you open them. Their source code is in their repositories.
 
-<h2 align="center">Featured work</h2>
+## Technical specifications
 
-<p align="center">
-  <a href="https://joancabrera.es/#projects"><img src="https://github-readme-box.vercel.app/api/render?config=eyJ0eXBlIjoid2ViLW1vY2t1cCIsInRoZW1lIjoiZGFyayIsInJhZGl1cyI6MTYsIm1vZGUiOiJncmlkIiwiY29sdW1ucyI6NCwiYnJvd3NlciI6dHJ1ZSwicHJvamVjdHMiOlt7InRpdGxlIjoiVUZXIE1hbmFnZXIgR1VJIiwic3RhY2siOiJFbGVjdHJvbiDCtyBSZWFjdCDCtyBTU0giLCJhZGRyZXNzIjoiaHR0cHM6Ly9naXRodWIuY29tL0pvYW5zaXRvaC91ZndfbWFuYWdlcl9ndWkiLCJpbWFnZSI6Imh0dHBzOi8vcmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbS9Kb2Fuc2l0b2gvdWZ3X21hbmFnZXJfZ3VpL21hc3Rlci9yZXNvdXJjZXMvbG9naW5fcHJldmlldy5wbmciLCJ1cmwiOiJodHRwczovL2dpdGh1Yi5jb20vSm9hbnNpdG9oL3Vmd19tYW5hZ2VyX2d1aSJ9LHsidGl0bGUiOiJEZWNpYmVsIExpbWl0ZXIiLCJzdGFjayI6IkNocm9tZSBFeHRlbnNpb24gLSBKYXZhU2NyaXB0IiwiYWRkcmVzcyI6Imh0dHBzOi8vY2hyb21ld2Vic3RvcmUuZ29vZ2xlLmNvbS9kZXRhaWwvZGVjaWJlbC1saW1pdGVyL2poZGZsZmFjamFscGNhamxlYXBpam1jbG5iaWxuamxoIiwiaW1hZ2UiOiJodHRwczovL2pvYW5jYWJyZXJhLmVzL19udXh0L2V4dGVuc2lvbi5GLWFKcHN4dS5wbmciLCJ1cmwiOiJodHRwczovL2Nocm9tZXdlYnN0b3JlLmdvb2dsZS5jb20vZGV0YWlsL2RlY2liZWwtbGltaXRlci9qaGRmbGZhY2phbHBjYWpsZWFwaWptY2xuYmlsbmpsaCJ9LHsidGl0bGUiOiJNb3ZpZXMgTGFuZGluZyBQYWdlIiwic3RhY2siOiJOdXh0IMK3IFZ1ZSDCtyBUYWlsd2luZCBDU1MiLCJhZGRyZXNzIjoiaHR0cHM6Ly9tb3ZpZXMuam9hbmNhYnJlcmEuZXMvIiwiaW1hZ2UiOiJodHRwczovL2pvYW5jYWJyZXJhLmVzL19udXh0L21vdmllcy41QzV5LW1BXy5qcGVnIiwidXJsIjoiaHR0cHM6Ly9tb3ZpZXMuam9hbmNhYnJlcmEuZXMvIn0seyJ0aXRsZSI6Ik1ldHJpY3MgRGFzaGJvYXJkIiwic3RhY2siOiJFbGVtZW50UGx1cyDCtyBWdWUgwrcgVml0ZSIsImFkZHJlc3MiOiJodHRwczovL2Rhc2hib2FyZC5qb2FuY2FicmVyYS5lcy9kYXNoYm9hcmQiLCJpbWFnZSI6Imh0dHBzOi8vam9hbmNhYnJlcmEuZXMvX251eHQvZGFzaGJvYXJkLnFGdVFvc2ZKLmpwZyIsInVybCI6Imh0dHBzOi8vZGFzaGJvYXJkLmpvYW5jYWJyZXJhLmVzL2Rhc2hib2FyZCJ9XX0" alt="Featured work browser mockups" /></a>
-</p>
+| Model | Full-stack and systems developer |
+| --- | --- |
+| **Made in** | Barcelona |
+| **In service since** | 2018 |
+| **Compatible with** | Windows, Linux, Android and any browser tab |
+| **Likes** | Small, sharp tools and interfaces that feel instant |
+| **Known behaviour** | Automates anything it has to do twice |
+| **Power supply** | [Coffee](https://buymeacoffee.com/joancabrera) |
+| **Status** | Open to new projects |
 
-<p align="center">
-  <a href="https://github.com/Joansitoh/ufw_manager_gui"><strong>UFW Manager GUI</strong></a>
-  &nbsp; · &nbsp;
-  <a href="https://chromewebstore.google.com/detail/decibel-limiter/jhdflfacjalpcajleapijmclnbilnjlh"><strong>Decibel Limiter</strong></a>
-  &nbsp; · &nbsp;
-  <a href="https://movies.joancabrera.es/"><strong>Movies Landing Page</strong></a>
-  &nbsp; · &nbsp;
-  <a href="https://joancabrera.es/#projects"><strong>Dashboards</strong></a>
-</p>
+<details>
+<summary><b>Previous model: Minecraft developer</b></summary>
 
-<br />
+<br>
 
-<h2 align="center">GitHub Stats</h2>
+I started with Java plugins for Minecraft servers. I was Head Developer at SnowCrash, Annihilate, SkillWars, Kirei and Ascend, and a developer at ColdNetwork.
 
-<p align="center">
-    <img src="https://streak-stats.demolab.com/?user=Joansitoh&amp;theme=github-green-purple&amp;border=9F9FA3" height="195" alt="GitHub streak" />
-  &nbsp;&nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Joansitoh&amp;layout=compact&amp;langs_count=8&amp;hide_border=false&amp;theme=chartreuse-dark" width="414" height="195" alt="Top programming languages" />
-</p>
+Spare parts are still available: [sLibs](https://github.com/Joansitoh/minecraft-slibs-api), [BungeeStaffs](https://github.com/Joansitoh/minecraft-bungeestaffs-plugin), [LunarParty](https://github.com/Joansitoh/minecraft-lunarparty-plugin) and [Grapple](https://github.com/Joansitoh/minecraft-grapple-plugin).
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Joansitoh&amp;theme=react-dark&amp;hide_border=true&amp;area=true&amp;custom_title=Contribution%20Graph" alt="Contribution graph" />
-</p>
+</details>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Joansitoh/Joansitoh/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
-</p>
+## Parts included
 
-<br />
+50 parts. Allen key not supplied.
 
-<h2 align="center">Selected Minecraft work</h2>
+| | Kind | Contents |
+| :---: | :--- | :--- |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/part-languages-dark.svg"><img src="assets/part-languages-light.svg" width="32" alt=""></picture> | **Languages** | `TypeScript` `JavaScript` `Rust` `Java` `Python` `Kotlin` `PHP` `Lua` `Bash` `QML` `HTML` `CSS` |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/part-interfaces-dark.svg"><img src="assets/part-interfaces-light.svg" width="32" alt=""></picture> | **Interfaces** | `React` `Vue` `Nuxt` `Vite` `Tailwind CSS` `Element Plus` `PrimeVue` `GSAP` `Three.js` |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/part-desktop-dark.svg"><img src="assets/part-desktop-light.svg" width="32" alt=""></picture> | **Desktop and mobile** | `Electron` `Tauri` `Slint` `Capacitor` `Android` `KDE Plasma` |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/part-backend-dark.svg"><img src="assets/part-backend-light.svg" width="32" alt=""></picture> | **Back end** | `Node.js` `Bun` `Express` `Socket.IO` `PostgreSQL` `MySQL` `MongoDB` `Redis` |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/part-servers-dark.svg"><img src="assets/part-servers-light.svg" width="32" alt=""></picture> | **Servers** | `Linux` `Nginx` `Apache` `Docker` `UFW` `rsyslog` `GitHub Actions` |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/part-mods-dark.svg"><img src="assets/part-mods-light.svg" width="32" alt=""></picture> | **Extensions and mods** | `WebExtensions` `WebAssembly` `Spigot` `BungeeCord` |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/part-automation-dark.svg"><img src="assets/part-automation-light.svg" width="32" alt=""></picture> | **Automation** | `n8n` `Claude Code` `LLM agents` `Playwright` |
 
-<p align="center"><i>Before general-purpose software, I built plugins, server systems and APIs for Minecraft communities.</i></p>
+## Automatic diagnostics
 
-<h3>Competitive networks</h3>
+If the display starts glitching, check for bugs. Do not trust the display.
 
-- **SnowCrash Network** - Annihilation PvP network, Head Developer. [snowcrash.us](https://snowcrash.us)
-- **Annihilate** - Annihilation PvP network, Head Developer. [annihilate.io](https://annihilate.io)
-- **ColdNetwork** - Practice PvP network, Developer.
-- **SkillWars Network** - Annihilation PvP network, Head Developer. [skillwars.us](https://skillwars.us)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Joansitoh/Joansitoh/output/contributions-dark.svg">
+  <img src="https://raw.githubusercontent.com/Joansitoh/Joansitoh/output/contributions-light.svg" width="100%" alt="My contribution graph on the screen of a diagnostic machine. A ladybird jumps on top and the squares start to glitch, turn green and spell: no bugs found. The ladybird whistles.">
+</picture>
 
-<h3>Additional game projects</h3>
+## If the problem persists
 
-- **Kirei** - MegaWalls network, Head Developer. Abandoned project.
-- **Ascend Network** - PvP and Survival network, Head Developer. Unpaid community project. [ascendmc.us](https://ascendmc.us)
-
-<p align="center">
-  <sub><code>Java</code> <code>Spigot</code> <code>Server systems</code> <code>Gameplay features</code> <code>APIs</code></sub>
-</p>
-
-<br />
-
-<p align="center">
-  <b>Currently building personal products and useful software.</b>
-  <br />
-  <a href="https://joancabrera.es">See everything at joancabrera.es</a>
-</p>
-
-<p align="center">
-  <sub>Full stack. Slightly obsessed with making things feel right.</sub>
-</p>
+Contact the manufacturer: **[dev@joancabrera.es](mailto:dev@joancabrera.es)**
